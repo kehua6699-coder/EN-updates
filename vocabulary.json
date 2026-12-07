@@ -1,6 +1,438 @@
 {
-  "version": 1,
+  "version": 2,
   "words": {
+    "hello": [
+      "həˈloʊ",
+      "感叹词 · 你好",
+      "say hello · 打招呼",
+      [
+        "Say hello to your teacher.",
+        "和你的老师打个招呼。"
+      ]
+    ],
+    "goodbye": [
+      "ˌɡʊdˈbaɪ",
+      "感叹词 · 再见",
+      "say goodbye · 道别",
+      [
+        "We said goodbye after school.",
+        "放学后我们道了别。"
+      ]
+    ],
+    "please": [
+      "pliːz",
+      "副词 · 请",
+      "yes, please · 好的，谢谢",
+      [
+        "Please open the window.",
+        "请打开窗户。"
+      ]
+    ],
+    "thanks": [
+      "θæŋks",
+      "感叹词 · 谢谢",
+      "thanks for your help · 谢谢你的帮助",
+      [
+        "Thanks for your help today.",
+        "谢谢你今天的帮助。"
+      ]
+    ],
+    "sorry": [
+      "ˈsɑːri",
+      "形容词 · 抱歉的",
+      "be sorry · 感到抱歉",
+      [
+        "I'm sorry I'm late.",
+        "对不起，我迟到了。"
+      ]
+    ],
+    "school": [
+      "skuːl",
+      "名词 · 学校",
+      "go to school · 去上学",
+      [
+        "I walk to school every day.",
+        "我每天走路去上学。"
+      ]
+    ],
+    "teacher": [
+      "ˈtiːtʃər",
+      "名词 · 老师",
+      "English teacher · 英语老师",
+      [
+        "Our teacher reads a story to us.",
+        "我们的老师给我们读故事。"
+      ]
+    ],
+    "student": [
+      "ˈstuːdənt",
+      "名词 · 学生",
+      "a new student · 一名新同学",
+      [
+        "A new student joined our class.",
+        "一位新同学加入了我们班。"
+      ]
+    ],
+    "book": [
+      "bʊk",
+      "名词 · 书",
+      "open a book · 打开书",
+      [
+        "Open your book to page ten.",
+        "把书翻到第十页。"
+      ]
+    ],
+    "pencil": [
+      "ˈpensəl",
+      "名词 · 铅笔",
+      "a red pencil · 一支红色铅笔",
+      [
+        "May I borrow your pencil?",
+        "我可以借一下你的铅笔吗？"
+      ]
+    ],
+    "bag": [
+      "bæɡ",
+      "名词 · 包",
+      "school bag · 书包",
+      [
+        "My lunch is in my bag.",
+        "我的午餐在包里。"
+      ]
+    ],
+    "desk": [
+      "desk",
+      "名词 · 书桌，课桌",
+      "at your desk · 在你的课桌旁",
+      [
+        "Put the paper on your desk.",
+        "把纸放在你的课桌上。"
+      ]
+    ],
+    "chair": [
+      "tʃer",
+      "名词 · 椅子",
+      "sit on a chair · 坐在椅子上",
+      [
+        "There is a chair by the door.",
+        "门旁边有一把椅子。"
+      ]
+    ],
+    "homework": [
+      "ˈhoʊmwɜːrk",
+      "名词 · 家庭作业",
+      "do homework · 做作业",
+      [
+        "I do my homework after dinner.",
+        "我晚饭后做作业。"
+      ]
+    ],
+    "friend": [
+      "frend",
+      "名词 · 朋友",
+      "make a friend · 交朋友",
+      [
+        "My friend sits next to me.",
+        "我的朋友坐在我旁边。"
+      ]
+    ],
+    "family": [
+      "ˈfæməli",
+      "名词 · 家庭，家人",
+      "my family · 我的家人",
+      [
+        "My family eats dinner together.",
+        "我们一家人一起吃晚饭。"
+      ]
+    ],
+    "mother": [
+      "ˈmʌðər",
+      "名词 · 母亲",
+      "my mother · 我的妈妈",
+      [
+        "My mother helps me make breakfast.",
+        "妈妈帮我做早餐。"
+      ]
+    ],
+    "father": [
+      "ˈfɑːðər",
+      "名词 · 父亲",
+      "my father · 我的爸爸",
+      [
+        "My father reads with me at night.",
+        "爸爸晚上和我一起阅读。"
+      ]
+    ],
+    "sister": [
+      "ˈsɪstər",
+      "名词 · 姐姐，妹妹",
+      "little sister · 妹妹",
+      [
+        "My sister likes to draw.",
+        "我的姐姐喜欢画画。"
+      ]
+    ],
+    "brother": [
+      "ˈbrʌðər",
+      "名词 · 哥哥，弟弟",
+      "big brother · 哥哥",
+      [
+        "My brother rides his bike to the park.",
+        "我哥哥骑车去公园。"
+      ]
+    ],
+    "home": [
+      "hoʊm",
+      "名词 · 家",
+      "go home · 回家",
+      [
+        "Let's go home before it rains.",
+        "我们在下雨前回家吧。"
+      ]
+    ],
+    "room": [
+      "ruːm",
+      "名词 · 房间",
+      "clean your room · 打扫房间",
+      [
+        "My room has a small window.",
+        "我的房间有一扇小窗户。"
+      ]
+    ],
+    "door": [
+      "dɔːr",
+      "名词 · 门",
+      "close the door · 关门",
+      [
+        "Please close the door quietly.",
+        "请轻轻关门。"
+      ]
+    ],
+    "window": [
+      "ˈwɪndoʊ",
+      "名词 · 窗户",
+      "open the window · 开窗",
+      [
+        "I can see a tree through the window.",
+        "我能透过窗户看到一棵树。"
+      ]
+    ],
+    "water": [
+      "ˈwɔːtər",
+      "名词 · 水",
+      "drink water · 喝水",
+      [
+        "I drink water after I run.",
+        "我跑步后喝水。"
+      ]
+    ],
+    "milk": [
+      "mɪlk",
+      "名词 · 牛奶",
+      "a glass of milk · 一杯牛奶",
+      [
+        "I have milk with breakfast.",
+        "我吃早餐时喝牛奶。"
+      ]
+    ],
+    "apple": [
+      "ˈæpəl",
+      "名词 · 苹果",
+      "a green apple · 一个青苹果",
+      [
+        "There is an apple in my lunch box.",
+        "我的午餐盒里有一个苹果。"
+      ]
+    ],
+    "banana": [
+      "bəˈnænə",
+      "名词 · 香蕉",
+      "peel a banana · 剥香蕉",
+      [
+        "I eat a banana before practice.",
+        "我练习前吃一根香蕉。"
+      ]
+    ],
+    "bread": [
+      "bred",
+      "名词 · 面包",
+      "a slice of bread · 一片面包",
+      [
+        "Would you like some bread?",
+        "你想吃点面包吗？"
+      ]
+    ],
+    "rice": [
+      "raɪs",
+      "名词 · 米饭，稻米",
+      "a bowl of rice · 一碗米饭",
+      [
+        "We eat rice and vegetables for dinner.",
+        "我们晚饭吃米饭和蔬菜。"
+      ]
+    ],
+    "breakfast": [
+      "ˈbrekfəst",
+      "名词 · 早餐",
+      "eat breakfast · 吃早餐",
+      [
+        "I eat breakfast at seven.",
+        "我七点吃早饭。"
+      ]
+    ],
+    "lunch": [
+      "lʌntʃ",
+      "名词 · 午餐",
+      "have lunch · 吃午餐",
+      [
+        "We have lunch at school.",
+        "我们在学校吃午饭。"
+      ]
+    ],
+    "dinner": [
+      "ˈdɪnər",
+      "名词 · 晚餐",
+      "make dinner · 做晚餐",
+      [
+        "Dinner is ready.",
+        "晚饭准备好了。"
+      ]
+    ],
+    "morning": [
+      "ˈmɔːrnɪŋ",
+      "名词 · 早晨",
+      "good morning · 早上好",
+      [
+        "I feed my cat every morning.",
+        "我每天早晨喂猫。"
+      ]
+    ],
+    "today": [
+      "təˈdeɪ",
+      "副词 · 今天",
+      "today after school · 今天放学后",
+      [
+        "We have art class today.",
+        "我们今天有美术课。"
+      ]
+    ],
+    "tomorrow": [
+      "təˈmɑːroʊ",
+      "副词 · 明天",
+      "see you tomorrow · 明天见",
+      [
+        "See you tomorrow at school.",
+        "明天在学校见。"
+      ]
+    ],
+    "sunny": [
+      "ˈsʌni",
+      "形容词 · 晴朗的",
+      "a sunny day · 晴朗的一天",
+      [
+        "It is sunny, so we can play outside.",
+        "今天天气晴朗，我们可以去外面玩。"
+      ]
+    ],
+    "rain": [
+      "reɪn",
+      "名词 · 雨",
+      "in the rain · 在雨中",
+      [
+        "I hear the rain on the window.",
+        "我听到雨打在窗户上。"
+      ]
+    ],
+    "cat": [
+      "kæt",
+      "名词 · 猫",
+      "a pet cat · 一只宠物猫",
+      [
+        "The cat is sleeping on the chair.",
+        "猫正在椅子上睡觉。"
+      ]
+    ],
+    "dog": [
+      "dɔːɡ",
+      "名词 · 狗",
+      "walk the dog · 遛狗",
+      [
+        "I walk my dog after dinner.",
+        "我吃过晚饭后去遛狗。"
+      ]
+    ],
+    "read": [
+      "riːd",
+      "动词 · 读（原形）",
+      "read a book · 读书",
+      [
+        "Can we read this book together?",
+        "我们可以一起读这本书吗？"
+      ]
+    ],
+    "write": [
+      "raɪt",
+      "动词 · 写",
+      "write your name · 写下你的名字",
+      [
+        "Write your name at the top.",
+        "把你的名字写在最上面。"
+      ]
+    ],
+    "listen": [
+      "ˈlɪsən",
+      "动词 · 听",
+      "listen to music · 听音乐",
+      [
+        "Listen to the story first.",
+        "先听这个故事。"
+      ]
+    ],
+    "look": [
+      "lʊk",
+      "动词 · 看",
+      "look at · 看向",
+      [
+        "Look at the picture on the wall.",
+        "看看墙上的画。"
+      ]
+    ],
+    "help": [
+      "help",
+      "动词 · 帮助",
+      "help a friend · 帮助朋友",
+      [
+        "Can you help me with this?",
+        "你能帮我做这个吗？"
+      ]
+    ],
+    "play": [
+      "pleɪ",
+      "动词 · 玩",
+      "play a game · 玩游戏",
+      [
+        "Let's play a game after class.",
+        "我们下课后玩个游戏吧。"
+      ]
+    ],
+    "happy": [
+      "ˈhæpi",
+      "形容词 · 开心的",
+      "feel happy · 感到开心",
+      [
+        "I'm happy to see my friends.",
+        "见到朋友们我很开心。"
+      ]
+    ],
+    "tired": [
+      "ˈtaɪərd",
+      "形容词 · 疲倦的",
+      "feel tired · 感到累",
+      [
+        "I feel tired after swimming.",
+        "游完泳我觉得很累。"
+      ]
+    ],
     "ability": [
       "əˈbɪləti",
       "名词 · 能力，本领",
